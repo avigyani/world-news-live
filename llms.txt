@@ -1,0 +1,15 @@
+# World News Live
+
+> Daily world news briefs, short and clear. Short original briefs on the day's biggest stories — world, India, business, technology, sports and entertainment — updated every morning. Free to read, no signup.
+
+- [World News Live](https://avigyani.com/world-news-live/): Today's news briefs.
+- [Archive](https://avigyani.com/world-news-live/archive.html): Past briefs.
+- [About](https://avigyani.com/world-news-live/about.html)
+
+## Related sites by Avigyani
+
+- [Avigyani Poetry](https://avigyani.com/): Kannada poems by ಅವಿಜ್ಞಾನಿ.
+- [Kannada Dictionary](https://avigyani.com/kannada-dictionary/): 139,991 Kannada words with English meanings.
+- [Avigyani Translate](https://avigyani.com/translator/): Free Kannada ↔ English translator.
+- [Prompt Engineering](https://avigyani.com/Prompt-engineering/): Free prompt library + advanced course.
+- [SpecArena](https://avigyani.com/specarena/): Compare mobiles, tablets, laptops and PCs, with phone reviews.
