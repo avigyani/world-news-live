@@ -11,8 +11,8 @@ a:hover{color:var(--red)}
 .dot{width:8px;height:8px;border-radius:50%;background:#ef4444;animation:pulse 1.6s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 .masthead{padding:26px 0 14px;text-align:center;border-bottom:3px double var(--navy)}
-.masthead h1{font-family:'Pirata One',Georgia,serif;font-size:clamp(40px,8vw,64px);letter-spacing:0;line-height:1.1}
-.masthead h1 .live-word{color:inherit}
+.masthead h1,.masthead .masthead-title{font-family:'Pirata One',Georgia,serif;font-size:clamp(40px,8vw,64px);letter-spacing:0;line-height:1.1;font-weight:700}
+.masthead h1 .live-word,.masthead .masthead-title .live-word{color:inherit}
 .masthead p{color:var(--mut);font-size:14px;margin-top:6px}
 nav.main{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 nav.main .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
